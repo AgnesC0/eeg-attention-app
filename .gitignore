@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.local
+
+# EEG session data / recordings / trained models (do not publish personal data)
+*.csv
+session_logs/
+sessions.csv
+history.csv
+baseline.json
+settings.json
+model_store/
+*.model
+*.pkl

@@ -3,3 +3,8 @@ pandas
 numpy
 scipy
 matplotlib
+
+# Optional, only needed for clean_app.py's "Connect Muse" live-device button.
+# Without it (or without a Muse actually connected), clean_app.py runs fine
+# in simulated/"fake mode" EEG data.
+# pylsl
